@@ -39,8 +39,6 @@ I build AI agents and the infrastructure around them: tools, memory, retrieval, 
 | 🎬 **AI Video Dub Generator** | AI-driven platform for seamless video dubbing across languages using Deepgram, OpenAI, and ElevenLabs | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ysskrishna/ai-video-dub-generator) |
 | 📊 **AI PPT Slide Generator** | AI-powered PowerPoint presentation generator using Google Gemini | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ysskrishna/ai-ppt-slide-generator) |
 
-**19** PyPI packages · **6** npm packages · **8** GitHub Actions · **4** BB plugins · **4** Google Sheets add-ons
-
 ## ⚙️ GitHub Actions
 
 Every Action is listed on the GitHub Marketplace. Most also ship as a CLI on PyPI or npm.
@@ -127,14 +125,6 @@ Free add-ons on the Google Workspace Marketplace.
 | **AI Tooling** | ![MCP](https://img.shields.io/badge/-MCP-000000?logo=modelcontextprotocol&logoColor=white&style=flat-square) ![Agent Skills](https://img.shields.io/badge/-Agent_Skills-D97757?logo=claude&logoColor=white&style=flat-square) ![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?logo=claude&logoColor=white&style=flat-square) ![Cursor](https://img.shields.io/badge/-Cursor-000000?logo=cursor&logoColor=white&style=flat-square) ![Composio](https://img.shields.io/badge/-Composio-000000?style=flat-square) ![Hindsight](https://img.shields.io/badge/-Hindsight_Memory-4B5563?style=flat-square) ![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?logo=playwright&logoColor=white&style=flat-square) ![sentence-transformers](https://img.shields.io/badge/-sentence--transformers-FFD21E?logo=huggingface&logoColor=black&style=flat-square) ![Hugging Face](https://img.shields.io/badge/-Hugging_Face-FFD21E?logo=huggingface&logoColor=black&style=flat-square) ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?logo=jupyter&logoColor=white&style=flat-square) |
 | **Databases** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white&style=flat-square) ![pgvector](https://img.shields.io/badge/-pgvector-336791?logo=postgresql&logoColor=white&style=flat-square) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white&style=flat-square) ![SQLite](https://img.shields.io/badge/-SQLite-003B57?logo=sqlite&logoColor=white&style=flat-square) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?logo=mongodb&logoColor=white&style=flat-square) ![Redis](https://img.shields.io/badge/-Redis-DC382D?logo=redis&logoColor=white&style=flat-square) ![Elasticsearch](https://img.shields.io/badge/-Elasticsearch-005571?logo=elasticsearch&logoColor=white&style=flat-square) ![ChromaDB](https://img.shields.io/badge/-ChromaDB-000000?logo=chromadb&logoColor=white&style=flat-square) ![Pinecone](https://img.shields.io/badge/-Pinecone-000000?style=flat-square) ![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?logo=firebase&logoColor=black&style=flat-square) |
 | **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/-AWS-232F3E?logo=amazonaws&logoColor=white&style=flat-square) ![Azure](https://img.shields.io/badge/-Azure-0078D4?logo=microsoftazure&logoColor=white&style=flat-square) ![Docker](https://img.shields.io/badge/-Docker-2496ED?logo=docker&logoColor=white&style=flat-square) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?logo=github-actions&logoColor=white&style=flat-square) ![uv](https://img.shields.io/badge/-uv-DE5FE9?style=flat-square) ![Vercel](https://img.shields.io/badge/-Vercel-000000?logo=vercel&logoColor=white&style=flat-square) ![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?logo=netlify&logoColor=white&style=flat-square) ![Heroku](https://img.shields.io/badge/-Heroku-430098?logo=heroku&logoColor=white&style=flat-square) ![Git](https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white&style=flat-square) ![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white&style=flat-square) |
-
-## Built and maintained by
-
-These projects are built and maintained by:
-
-| | Name | GitHub | Role |
-|---|------|--------|------|
-| <img src="https://github.com/ysskrishna.png?size=120" width="60" height="60" alt="Y. Siva Sai Krishna"> | **Y. Siva Sai Krishna** | [@ysskrishna](https://github.com/ysskrishna) | Creator |
 
 ## 📈 GitHub Stats
 
